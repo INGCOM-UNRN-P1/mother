@@ -39,6 +39,7 @@ aula = "Clases (Google Meet y Slides) y exámenes supervisados."
 
 [[repo]]
 nombre = "daedalus"
+carpeta = "c/satelites/daedalus"
 url = "https://github.com/INGCOM-UNRN-P1/daedalus"
 tipo = "cli"
 paquete = "daedalus"
@@ -50,6 +51,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "gaff"
+carpeta = "c/satelites/gaff"
 url = "https://github.com/INGCOM-UNRN-P1/gaff"
 tipo = "cli"
 paquete = "gaff"
@@ -61,6 +63,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "hal"
+carpeta = "c/satelites/hal"
 url = "https://github.com/INGCOM-UNRN-P1/hal"
 tipo = "cli"
 paquete = "hal"
@@ -72,6 +75,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "bishop"
+carpeta = "c/satelites/bishop"
 url = "https://github.com/INGCOM-UNRN-P1/bishop"
 tipo = "cli"
 paquete = "bishop"
@@ -84,6 +88,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "spunkmeyer"
+carpeta = "c/satelites/spunkmeyer"
 url = "https://github.com/INGCOM-UNRN-P1/spunkmeyer"
 tipo = "cli"
 paquete = "spunkmeyer"
@@ -95,6 +100,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "kaneda"
+carpeta = "c/satelites/kaneda"
 url = "https://github.com/INGCOM-UNRN-P1/kaneda"
 tipo = "cli"
 paquete = "kaneda"
@@ -106,6 +112,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "nostromo"
+carpeta = "c/satelites/nostromo"
 url = "https://github.com/INGCOM-UNRN-P1/nostromo"
 tipo = "cli"
 paquete = "nostromo"
@@ -117,6 +124,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "ripley"
+carpeta = "c/satelites/ripley"
 url = "https://github.com/INGCOM-UNRN-P1/ripley"
 tipo = "cli"
 paquete = "ripley"
@@ -130,6 +138,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "brett"
+carpeta = "c/satelites/brett"
 url = "https://github.com/INGCOM-UNRN-P1/brett"
 tipo = "cli"
 paquete = "brett"
@@ -141,6 +150,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "callahan"
+carpeta = "c/satelites/callahan"
 url = "https://github.com/INGCOM-UNRN-P1/callahan"
 tipo = "cli"
 paquete = "callahan"
@@ -152,6 +162,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "corbel"
+carpeta = "c/satelites/corbel"
 url = "https://github.com/INGCOM-UNRN-P1/corbel"
 tipo = "cli"
 paquete = "corbel"
@@ -163,6 +174,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "crowe"
+carpeta = "c/satelites/crowe"
 url = "https://github.com/INGCOM-UNRN-P1/crowe"
 tipo = "cli"
 paquete = "crowe"
@@ -174,6 +186,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "dietrich"
+carpeta = "c/satelites/dietrich"
 url = "https://github.com/INGCOM-UNRN-P1/dietrich"
 tipo = "cli"
 paquete = "dietrich"
@@ -185,6 +198,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "drake"
+carpeta = "c/satelites/drake"
 url = "https://github.com/INGCOM-UNRN-P1/drake"
 tipo = "cli"
 paquete = "drake"
@@ -209,6 +223,7 @@ estado = "retirado"
 
 [[repo]]
 nombre = "ferro"
+carpeta = "c/satelites/ferro"
 url = "https://github.com/INGCOM-UNRN-P1/ferro"
 tipo = "cli"
 paquete = "ferro"
@@ -221,6 +236,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "giger"
+carpeta = "c/satelites/giger"
 url = "https://github.com/INGCOM-UNRN-P1/giger"
 tipo = "cli"
 paquete = "giger"
@@ -232,6 +248,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "holden"
+carpeta = "c/satelites/holden"
 url = "https://github.com/INGCOM-UNRN-P1/holden"
 tipo = "cli"
 paquete = "holden"
@@ -243,6 +260,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "kane"
+carpeta = "c/satelites/kane"
 url = "https://github.com/INGCOM-UNRN-P1/kane"
 tipo = "cli"
 paquete = "kane"
@@ -254,6 +272,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "motoko"
+carpeta = "c/satelites/motoko"
 url = "https://github.com/INGCOM-UNRN-P1/motoko"
 tipo = "cli"
 paquete = "motoko"
@@ -265,6 +284,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "parker"
+carpeta = "c/satelites/parker"
 url = "https://github.com/INGCOM-UNRN-P1/parker"
 tipo = "cli"
 paquete = "parker"
@@ -276,6 +296,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "rachel"
+carpeta = "c/satelites/rachel"
 url = "https://github.com/INGCOM-UNRN-P1/rachel"
 tipo = "cli"
 paquete = "rachel"
@@ -287,6 +308,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "sebastian"
+carpeta = "c/satelites/sebastian"
 url = "https://github.com/INGCOM-UNRN-P1/sebastian"
 tipo = "cli"
 paquete = "sebastian"
@@ -299,6 +321,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "tetsuo"
+carpeta = "c/satelites/tetsuo"
 url = "https://github.com/INGCOM-UNRN-P1/tetsuo"
 tipo = "cli"
 paquete = "tetsuo"
@@ -311,6 +334,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "tyrell"
+carpeta = "c/satelites/tyrell"
 url = "https://github.com/INGCOM-UNRN-P1/tyrell"
 tipo = "cli"
 paquete = "tyrell"
@@ -322,6 +346,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "vasquez"
+carpeta = "c/satelites/vasquez"
 url = "https://github.com/INGCOM-UNRN-P1/vasquez"
 tipo = "cli"
 paquete = "vasquez"
@@ -333,6 +358,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "vassili"
+carpeta = "c/satelites/vassili"
 url = "https://github.com/INGCOM-UNRN-P1/vassili"
 tipo = "cli"
 paquete = "vassili"
@@ -345,6 +371,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "weyl"
+carpeta = "c/satelites/weyl"
 url = "https://github.com/INGCOM-UNRN-P1/weyl"
 tipo = "cli"
 paquete = "weyl"
@@ -356,6 +383,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "wierzbowski"
+carpeta = "c/satelites/wierzbowski"
 url = "https://github.com/INGCOM-UNRN-P1/wierzbowski"
 tipo = "cli"
 paquete = "wierzbowski"
@@ -367,6 +395,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "zhora"
+carpeta = "c/satelites/zhora"
 url = "https://github.com/INGCOM-UNRN-P1/zhora"
 tipo = "cli"
 paquete = "zhora"
@@ -380,7 +409,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "dredd"
-url = "https://github.com/INGCOM-UNRN-P1/dredd"
+carpeta = "docente/evaluacion/dredd"
+url = "https://github.com/INGCOM-UNRN/dredd"
 tipo = "cli"
 paquete = "dredd"
 ejecutables = ["dredd"]
@@ -402,7 +432,8 @@ estado = "retirado"
 
 [[repo]]
 nombre = "uatu-tools"
-url = "https://github.com/INGCOM-UNRN-P1/uatu-tools"
+carpeta = "docente/supervisión/uatu-tools"
+url = "https://github.com/INGCOM-UNRN/uatu-tools"
 tipo = "cli"
 paquete = "uatu-tools"
 ejecutables = ["uatu-audit", "uatu-admin"]
@@ -414,6 +445,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "deckard"
+carpeta = "docente/contenidos/deckard"
 url = "https://github.com/INGCOM-UNRN/deckard"
 tipo = "cli"
 paquete = "deckard"
@@ -425,6 +457,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "alucarD"
+carpeta = "docente/contenidos/alucarD"
 url = "https://github.com/INGCOM-UNRN/alucarD"
 tipo = "cli"
 paquete = "generador-examenes"
@@ -436,7 +469,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "idkfa"
-url = "https://github.com/INGCOM-UNRN-P1/idkfa"
+carpeta = "docente/contenidos/idkfa"
+url = "https://github.com/INGCOM-UNRN/idkfa"
 tipo = "cli"
 paquete = "idkfa"
 ejecutables = ["idkfa"]
@@ -447,6 +481,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "voight"
+carpeta = "docente/contenidos/voight"
 url = "https://github.com/INGCOM-UNRN/voight"
 tipo = "cli"
 paquete = "voight"
@@ -458,7 +493,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "myst-tools"
-url = "https://github.com/martinvilu/mystmd-tools"
+carpeta = "comun/formatos/myst-tools"
+url = "https://github.com/INGCOM-UNRN/mystmd-tools"
 tipo = "cli"
 paquete = "myst-tools"
 ejecutables = ["myst-tools"]
@@ -468,6 +504,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "scorm-tools"
+carpeta = "comun/formatos/scorm-tools"
 url = "https://github.com/INGCOM-UNRN/scorm-tools"
 tipo = "cli"
 paquete = "scorm-tools"
@@ -479,6 +516,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "hardboiled"
+carpeta = "c/soporte/hardboiled"
 url = "https://github.com/INGCOM-UNRN-P1/hardboiled"
 tipo = "cli"
 paquete = "hardboiled"
@@ -490,6 +528,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "apunte"
+carpeta = "c/documentacion/apunte"
 url = "https://github.com/INGCOM-UNRN-P1/INGCOM-UNRN-P1.github.io"
 tipo = "contenido"
 perfiles = ["contenido"]
@@ -499,7 +538,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "meet-tools"
-url = "https://github.com/martinvilu/meet-tools"
+carpeta = "docente/administracion/meet-tools"
+url = "https://github.com/INGCOM-UNRN/meet-tools"
 tipo = "cli"
 paquete = "meet-tools"
 ejecutables = ["meet-tools"]
@@ -509,7 +549,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "slide-tools"
-url = "https://github.com/martinvilu/slides-tools"
+carpeta = "docente/administracion/slide-tools"
+url = "https://github.com/INGCOM-UNRN/slides-tools"
 tipo = "cli"
 paquete = "slide-tools"
 ejecutables = ["slide-tools"]
@@ -519,6 +560,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "mother"
+carpeta = "c/gestion/mother"
 url = "https://github.com/INGCOM-UNRN-P1/mother"
 tipo = "cli"
 paquete = "mother"
@@ -528,6 +570,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "jonesy"
+carpeta = "c/soporte/jonesy"
 url = "https://github.com/INGCOM-UNRN-P1/jonesy"
 tipo = "binario"
 ejecutables = ["jonesy"]
@@ -537,6 +580,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "construct"
+carpeta = "c/soporte/construct"
 url = "https://github.com/INGCOM-UNRN-P1/construct"
 tipo = "cli"
 paquete = "construct"
@@ -548,6 +592,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "sulaco"
+carpeta = "docente/evaluacion/sulaco"
 url = "https://github.com/INGCOM-UNRN-P1/sulaco"
 tipo = "workflows"
 perfiles = ["docente"]
@@ -555,6 +600,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "corpus"
+carpeta = "c/datos/corpus"
 url = "https://github.com/INGCOM-UNRN-P1/corpus"
 tipo = "datos"
 perfiles = ["docente"]
@@ -562,7 +608,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "yutani"
-url = "https://github.com/INGCOM-UNRN-P1/yutani"
+carpeta = "comun/librerias/yutani"
+url = "https://github.com/INGCOM-UNRN/yutani"
 tipo = "biblioteca"
 paquete = "yutani"
 perfiles = ["estudiante", "analisis", "docente", "contenido", "aula"]
@@ -570,7 +617,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "cast-tools-common"
-url = "https://github.com/martinvilu/cast-tools-common"
+carpeta = "comun/librerias/cast-tools-common"
+url = "https://github.com/INGCOM-UNRN/cast-tools-common"
 tipo = "biblioteca"
 paquete = "cast-tools-common"
 perfiles = ["aula"]
@@ -578,14 +626,16 @@ estado = "activo"
 
 [[repo]]
 nombre = "uatu"
-url = "https://github.com/INGCOM-UNRN-P1/uatu"
+carpeta = "docente/supervisión/uatu"
+url = "https://github.com/INGCOM-UNRN/uatu"
 tipo = "extension-vscode"
 perfiles = ["aula"]
 estado = "activo"
 
 [[repo]]
 nombre = "uatu-demo"
-url = "https://github.com/INGCOM-UNRN-P1/uatu-demo"
+carpeta = "docente/supervisión/uatu-demo"
+url = "https://github.com/INGCOM-UNRN/uatu-demo"
 tipo = "ejemplo"
 perfiles = ["aula"]
 estado = "activo"
@@ -601,6 +651,7 @@ estado = "retirado"
 
 [[repo]]
 nombre = "cyberdeck"
+carpeta = "c/soporte/cyberdeck"
 tipo = "especificacion"
 perfiles = ["aula"]
 estado = "especificacion"
@@ -609,6 +660,7 @@ estado = "especificacion"
 
 [[repo]]
 nombre = "p1-tools"
+carpeta = "c/gestion/p1-tools"
 url = "https://github.com/INGCOM-UNRN-P1/toolbox"
 tipo = "documentacion"
 perfiles = ["docente"]
@@ -616,14 +668,15 @@ estado = "activo"
 
 [[repo]]
 nombre = "entorno"
-url = "https://github.com/INGCOM-UNRN-P1/entorno"
+carpeta = "comun/entorno/entorno"
+url = "https://github.com/INGCOM-UNRN/entorno"
 tipo = "entorno"
 perfiles = ["estudiante"]
 estado = "activo"
 
 [[repo]]
 nombre = "plantilla-TP"
-carpeta = "plantillas/plantilla-TP"
+carpeta = "c/plantillas/plantilla-TP"
 url = "https://github.com/INGCOM-UNRN-P1/plantilla-TP"
 tipo = "plantilla"
 perfiles = ["estudiante"]
@@ -631,7 +684,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "plantilla-final"
-carpeta = "plantillas/plantilla-final"
+carpeta = "c/plantillas/plantilla-final"
 url = "https://github.com/INGCOM-UNRN-P1/plantilla-final"
 tipo = "plantilla"
 perfiles = ["estudiante"]
@@ -639,7 +692,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "plantilla-libreria"
-carpeta = "plantillas/plantilla-libreria"
+carpeta = "c/plantillas/plantilla-libreria"
 url = "https://github.com/INGCOM-UNRN-P1/plantilla-libreria"
 tipo = "plantilla"
 perfiles = ["estudiante"]
@@ -647,7 +700,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "treadstone"
-carpeta = "librerias/treadstone"
+carpeta = "c/librerias/treadstone"
 url = "https://github.com/INGCOM-UNRN-P1/treadstone"
 tipo = "libreria-c"
 perfiles = ["estudiante"]
@@ -655,7 +708,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "bitmaps"
-carpeta = "librerias/bitmaps"
+carpeta = "c/librerias/bitmaps"
 url = "https://github.com/INGCOM-UNRN-P1/bitmaps"
 tipo = "libreria-c"
 perfiles = ["estudiante"]
@@ -663,7 +716,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "sonido"
-carpeta = "librerias/sonido"
+carpeta = "c/librerias/sonido"
 url = "https://github.com/INGCOM-UNRN-P1/sonido"
 tipo = "libreria-c"
 perfiles = ["estudiante"]
@@ -671,13 +724,15 @@ estado = "activo"
 
 [[repo]]
 nombre = "gestion"
-url = "https://github.com/martinvilu/gestion"
+carpeta = "docente/administracion/gestion"
+url = "https://github.com/INGCOM-UNRN/gestion"
 tipo = "apps-script"
 perfiles = ["docente"]
 estado = "activo"
 
 [[repo]]
 nombre = "smoke_scorm"
+carpeta = "c/datos/corpus/smoke_scorm"
 tipo = "ejemplo"
 perfiles = ["contenido"]
 estado = "activo"
@@ -688,3 +743,124 @@ url = "https://github.com/martinvilu/puppetmaster"
 tipo = "android"
 perfiles = []
 estado = "ajeno"
+[[repo]]
+nombre = "enunciados"
+carpeta = "docente/contenidos/enunciados"
+url = "https://github.com/INGCOM-UNRN-P1/enunciados"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "activo"
+
+[[repo]]
+nombre = "manual-herramientas"
+carpeta = "c/documentacion/manual-herramientas"
+url = "https://github.com/INGCOM-UNRN/manual-herramientas"
+tipo = "documentacion"
+perfiles = ["estudiante", "docente"]
+estado = "activo"
+
+[[repo]]
+nombre = "mini_valgrind"
+carpeta = "c/librerias/mini_valgrind"
+tipo = "libreria-c"
+perfiles = ["estudiante"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "actividad-estudiante-ejemplo"
+carpeta = "c/datos/corpus/actividad-estudiante-ejemplo"
+tipo = "ejemplo"
+perfiles = ["docente"]
+estado = "activo"
+
+[[repo]]
+nombre = "proctorexam"
+carpeta = "docente/supervisión/proctorexam"
+tipo = "especificacion"
+perfiles = ["aula", "docente"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "walter"
+carpeta = "docente/contenidos/walter"
+tipo = "extension-vscode"
+perfiles = ["contenido", "docente"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "apunte-java"
+carpeta = "java/documentacion/apunte"
+url = "https://github.com/INGCOM-UNRN-PII/INGCOM-UNRN-PII.github.io"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "activo"
+
+[[repo]]
+nombre = "entorno-java"
+carpeta = "java/satelites/entorno"
+url = "https://github.com/INGCOM-UNRN-PII/entorno-portatil"
+tipo = "entorno"
+perfiles = ["estudiante", "aula"]
+estado = "activo"
+
+[[repo]]
+nombre = "proyecto-gradle"
+carpeta = "java/satelites/proyecto-gradle"
+url = "https://github.com/INGCOM-UNRN-PII/proyecto-gradle"
+tipo = "plantilla"
+perfiles = ["estudiante"]
+estado = "activo"
+
+[[repo]]
+nombre = "ingreso-apunte"
+carpeta = "python/documentacion/ingreso-apunte"
+url = "https://github.com/INGCOM-UNRN/apunte-ingreso"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "activo"
+
+[[repo]]
+nombre = "presentaciones-ingreso"
+carpeta = "python/documentacion/presentaciones-ingreso"
+url = "https://github.com/INGCOM-UNRN/presentaciones-ingreso"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "activo"
+
+[[repo]]
+nombre = "jupyterlite"
+carpeta = "python/satelites/jupyterlite"
+url = "https://github.com/INGCOM-UNRN/jupyterlite"
+tipo = "entorno"
+perfiles = ["estudiante", "aula"]
+estado = "activo"
+
+[[repo]]
+nombre = "xeus-lite-demo"
+carpeta = "python/satelites/xeus-lite-demo"
+url = "https://github.com/jupyterlite/xeus-lite-demo"
+tipo = "entorno"
+perfiles = []
+estado = "ajeno"
+
+[[repo]]
+nombre = "ripley-py"
+carpeta = "python/satelites/ripley-py"
+url = "https://github.com/INGCOM-UNRN/ripley-py"
+tipo = "cli"
+paquete = "ripley-py"
+ejecutables = ["ripley-py", "daedalus-py", "hal-py", "spunkmeyer-py", "kaneda-py"]
+plugin_ripley = "python"
+perfiles = ["estudiante", "analisis", "docente"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "ripley-java"
+carpeta = "java/satelites/ripley-java"
+url = "https://github.com/INGCOM-UNRN/ripley-java"
+tipo = "cli"
+paquete = "ripley-java"
+ejecutables = ["ripley-java", "daedalus-java", "hal-java", "spunkmeyer-java", "motoko-java", "bishop-java"]
+plugin_ripley = "java"
+perfiles = ["estudiante", "analisis", "docente"]
+estado = "sin-publicar"
