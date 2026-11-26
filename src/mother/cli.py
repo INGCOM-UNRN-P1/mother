@@ -10,12 +10,14 @@ antes de que haya cualquier otra herramienta instalada, y distribuirse como un
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
 import shutil
 import subprocess
 import sys
+import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -24,6 +26,9 @@ from mother.manifiesto import Manifiesto, ManifiestoInvalido, Repo, cargar
 
 SCHEMA_VERSION = "1.0.0"
 URL_UV = "https://docs.astral.sh/uv/getting-started/installation/"
+JPLAG_JAR_DEFAULT = Path.home() / ".local" / "share" / "p1-tools" / "jars" / "jplag.jar"
+JPLAG_URL_DEFAULT = "https://github.com/jplag/JPlag/releases/download/v5.1.0/jplag-5.1.0-jar-with-dependencies.jar"
+JPLAG_SHA256_ENV = "JPLAG_SHA256"
 
 
 @dataclass
@@ -88,23 +93,52 @@ def cmd_listar(args: argparse.Namespace, manifiesto: Manifiesto) -> int:
     return 0
 
 
+def aprovisionar_jplag(
+    destino: Path | None = None,
+    url: str = JPLAG_URL_DEFAULT,
+    sha256_esperado: str | None = None,
+    simular: bool = False,
+) -> tuple[bool, str]:
+    """Descarga y verifica opcionalmente por SHA-256 el JAR de JPlag en destino."""
+    ruta = destino or Path(os.environ.get("JPLAG_JAR", str(JPLAG_JAR_DEFAULT)))
+    esperado = (sha256_esperado if sha256_esperado is not None else os.environ.get(JPLAG_SHA256_ENV, "")).strip().lower()
+    if simular:
+        return True, f"$ descarga {url} -> {ruta}"
+    try:
+        with urllib.request.urlopen(url, timeout=60) as resp:
+            contenido = resp.read()
+    except (OSError, ValueError) as exc:
+        return False, f"No se pudo descargar jplag.jar desde {url}: {exc}"
+    calculado = hashlib.sha256(contenido).hexdigest().lower()
+    if esperado and calculado != esperado:
+        return False, f"SHA-256 inválido para jplag.jar: esperado {esperado}, obtenido {calculado}"
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    ruta.write_bytes(contenido)
+    return True, f"jplag.jar instalado en {ruta} (sha256={calculado})"
+
+
 def cmd_instalar(args: argparse.Namespace, manifiesto: Manifiesto) -> int:
     if args.desde_archivo:
         return _instalar_offline(args)
-    if not args.perfil and not args.todo:
+    setup_jplag = getattr(args, "setup_jplag", False)
+    if not args.perfil and not args.todo and not setup_jplag:
         print("Indicá qué instalar: --perfil estudiante|analisis|docente|contenido|aula (repetible) o --todo.",
               file=sys.stderr)
         return 2
     if args.editable and not args.local:
         print("--editable solo tiene sentido con --local RAIZ (los clones que se van a editar).", file=sys.stderr)
         return 2
-    if not args.simular and shutil.which("uv") is None:
+    if not args.simular and (args.perfil or args.todo) and shutil.which("uv") is None:
         print(f"Error: mother instala con uv y no está en el PATH. Instalalo siguiendo {URL_UV}", file=sys.stderr)
         return 1
     fallidas = []
-    seleccionados = manifiesto.seleccionar(
-        None if args.todo else _perfiles(args),
-        excluir=getattr(args, "excluir", None),
+    seleccionados = (
+        manifiesto.seleccionar(
+            None if args.todo else _perfiles(args),
+            excluir=getattr(args, "excluir", None),
+        )
+        if (args.perfil or args.todo)
+        else []
     )
     for repo in seleccionados:
         comando = ["uv", "tool", "install"]
@@ -130,6 +164,11 @@ def cmd_instalar(args: argparse.Namespace, manifiesto: Manifiesto) -> int:
         print("$ " + " ".join(cmd_setup), flush=True)
         if not args.simular and subprocess.run(cmd_setup).returncode != 0:
             fallidas.append("construct (setup)")
+    if setup_jplag:
+        ok_jplag, msg_jplag = aprovisionar_jplag(simular=args.simular)
+        print(msg_jplag, flush=True)
+        if not ok_jplag:
+            fallidas.append("jplag.jar")
     if fallidas:
         print(f"\nNo se pudieron instalar: {', '.join(fallidas)}", file=sys.stderr)
         return 1
@@ -200,6 +239,15 @@ def _chequeos_base() -> list[dict]:
         chequeos.append({"nombre": nombre, "requerido": True, "ok": bool(ruta),
                          "detalle": (version[0] if version else "") if ruta else "No encontrado en el PATH",
                          "proposito": proposito, "sugerencia": "" if ruta else sugerencia})
+    ruta_jplag = Path(os.environ.get("JPLAG_JAR", str(JPLAG_JAR_DEFAULT)))
+    chequeos.append({
+        "nombre": "jplag",
+        "requerido": False,
+        "ok": ruta_jplag.is_file(),
+        "detalle": str(ruta_jplag) if ruta_jplag.is_file() else "no instalado (opcional: winnowing como fallback)",
+        "proposito": "Detección de similitud estructural multi-lenguaje (perfil docente)",
+        "sugerencia": "" if ruta_jplag.is_file() else "mother instalar --perfil docente --setup-jplag",
+    })
     return chequeos
 
 
@@ -596,6 +644,8 @@ def construir_parser() -> argparse.ArgumentParser:
                    help="no instalar esta herramienta (repetible, ej. construct dentro de la VM)")
     p.add_argument("--setup-construct", action="store_true",
                    help="ejecutar `construct setup` tras instalar construct para descargar la imagen del Guest")
+    p.add_argument("--setup-jplag", action="store_true",
+                   help="descargar jplag.jar en ~/.local/share/p1-tools/jars/jplag.jar para el perfil docente")
     p.add_argument("--desde-archivo", type=Path, metavar="PAQUETE",
                    help="instalar sin red desde el .tar.gz de `mother empaquetar-offline` (verifica cada suma SHA-256)")
 
