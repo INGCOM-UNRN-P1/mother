@@ -115,7 +115,7 @@ def descargar_verificado(url: str, destino: Path) -> None:
 
 
 def empaquetar(repos: list[Repo], salida: Path, *, perfiles: list[str], cuatrimestre: str | None,
-               python: str, zipapps: bool = True) -> dict:
+               python: str, zipapps: bool = True, jplag_jar: Path | None = None) -> dict:
     """Arma el paquete en `salida` y devuelve su `paquete.json`."""
     if shutil.which("uv") is None:
         raise ErrorDePaquete("hace falta uv (y red) para armar el paquete")
@@ -152,6 +152,13 @@ def empaquetar(repos: list[Repo], salida: Path, *, perfiles: list[str], cuatrime
                     lista_zipapps.append("zipapps/ripley.pyz")
                 except (urllib.error.URLError, OSError) as error:
                     print(f"· sin ripley.pyz en el paquete (no se pudo descargar: {error})", file=sys.stderr)
+        lista_jars = []
+        if jplag_jar is not None:
+            if not jplag_jar.is_file():
+                raise ErrorDePaquete(f"no se encontró jplag.jar en {jplag_jar}")
+            (raiz / "jars").mkdir(exist_ok=True)
+            shutil.copyfile(jplag_jar, raiz / "jars" / "jplag.jar")
+            lista_jars.append("jars/jplag.jar")
         archivos = {p.relative_to(raiz).as_posix(): sha256(p) for p in sorted(raiz.rglob("*")) if p.is_file()}
         datos = {
             "schema_version": ESQUEMA_PAQUETE,
@@ -163,6 +170,7 @@ def empaquetar(repos: list[Repo], salida: Path, *, perfiles: list[str], cuatrime
             "plataforma": sysconfig.get_platform(),
             "herramientas": herramientas,
             "zipapps": lista_zipapps,
+            "jars": lista_jars,
             "archivos": archivos,
         }
         (raiz / "paquete.json").write_text(json.dumps(datos, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -223,7 +231,7 @@ def comando_instalacion(herramienta: dict, raiz: Path, python: str, overrides: P
 
 
 def instalar_desde_archivo(archivo: Path, *, forzar: bool = False, simular: bool = False,
-                           binarios: Path | None = None) -> int:
+                           binarios: Path | None = None, jars_dir: Path | None = None) -> int:
     with tempfile.TemporaryDirectory(prefix="mother-offline-") as tmp:
         raiz = _extraer(archivo, Path(tmp))
         datos = verificar(raiz)
@@ -252,6 +260,14 @@ def instalar_desde_archivo(archivo: Path, *, forzar: bool = False, simular: bool
                     binarios.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(raiz / zipapp_rel, destino)
                     destino.chmod(0o755)
+        if datos.get("jars"):
+            destino_jars = jars_dir or (Path.home() / ".local" / "share" / "p1-tools" / "jars")
+            for jar_rel in datos["jars"]:
+                destino = destino_jars / Path(jar_rel).name
+                print(f"$ copiar {jar_rel} → {destino}", flush=True)
+                if not simular:
+                    destino_jars.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(raiz / jar_rel, destino)
     if fallidas:
         print(f"\nNo se pudieron instalar: {', '.join(fallidas)}. ¿Está Python {datos['python']} en esta máquina? "
               f"(uv sin red no lo puede descargar)", file=sys.stderr)

@@ -190,3 +190,26 @@ def test_cli(paquete, tmp_path, capsys):
     (tmp_path / "roto.tar.gz").write_bytes(b"no es un tar")
     assert cli.main(["--manifiesto", str(ruta), "instalar", "--desde-archivo", str(tmp_path / "roto.tar.gz")]) == 1
     assert "no es un .tar.gz legible" in capsys.readouterr().err
+
+
+def test_empaquetar_e_instalar_con_jplag(tmp_path, monkeypatch):
+    def ruedas(repo, python, destino):
+        destino.mkdir(parents=True, exist_ok=True)
+        for nombre, contenido in RUEDAS[repo.nombre].items():
+            (destino / nombre).write_bytes(contenido)
+        return sorted(destino.glob("*.whl"))
+
+    monkeypatch.setattr(offline, "_ruedas", ruedas)
+    monkeypatch.setattr(offline.shutil, "which", lambda nombre: "/usr/bin/" + nombre)
+    monkeypatch.setattr(offline.subprocess, "run", lambda *a, **k: type("R", (), {"returncode": 0})())
+    jar_origen = tmp_path / "jplag.jar"
+    jar_origen.write_bytes(b"PK\x03\x04jplag-test")
+    salida = tmp_path / "con-jplag.tar.gz"
+    repos = interpretar(textwrap.dedent(MANIFIESTO), "prueba").seleccionar(["estudiante"])
+    datos = offline.empaquetar(repos, salida, perfiles=["estudiante"], cuatrimestre=None, python="3.12",
+                               zipapps=False, jplag_jar=jar_origen)
+    assert datos["jars"] == ["jars/jplag.jar"]
+    assert "jars/jplag.jar" in datos["archivos"]
+    jars_dest = tmp_path / "jars-dest"
+    assert offline.instalar_desde_archivo(salida, jars_dir=jars_dest) == 0
+    assert (jars_dest / "jplag.jar").read_bytes() == b"PK\x03\x04jplag-test"

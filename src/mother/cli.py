@@ -197,9 +197,12 @@ def cmd_empaquetar(args: argparse.Namespace, manifiesto: Manifiesto) -> int:
     perfiles = _perfiles(args) or ["estudiante"]
     repos = manifiesto.seleccionar(perfiles)
     salida = args.salida or Path(f"mother-offline-{'-'.join(perfiles)}.tar.gz")
+    jplag_jar = args.jplag
+    if jplag_jar is None and args.con_jplag:
+        jplag_jar = Path.home() / ".local" / "share" / "p1-tools" / "jars" / "jplag.jar"
     try:
         datos = empaquetar(repos, salida, perfiles=perfiles, cuatrimestre=manifiesto.cuatrimestre_vigente or None,
-                           python=args.python or version_python(), zipapps=not args.sin_zipapps)
+                           python=args.python or version_python(), zipapps=not args.sin_zipapps, jplag_jar=jplag_jar)
     except ErrorDePaquete as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1
@@ -685,6 +688,9 @@ def construir_parser() -> argparse.ArgumentParser:
                    help="por defecto, mother-offline-<perfil>.tar.gz en la carpeta actual")
     p.add_argument("--python", metavar="X.Y", help="versión de Python de las máquinas del laboratorio (por defecto, esta)")
     p.add_argument("--sin-zipapps", action="store_true", help="sin mother.pyz ni ripley.pyz")
+    p.add_argument("--jplag", type=Path, metavar="ARCHIVO", help="incluir este jplag.jar en el paquete offline")
+    p.add_argument("--con-jplag", action="store_true",
+                   help="incluir ~/.local/share/p1-tools/jars/jplag.jar en el paquete offline")
 
     p = sub.add_parser("auditar", help="la matriz del cuatrimestre fijada a tags o commits completos, nunca a ramas (para el CI)")
     perfil(p)
