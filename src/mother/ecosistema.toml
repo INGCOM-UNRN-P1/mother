@@ -855,7 +855,8 @@ paquete = "ripley-py"
 ejecutables = ["ripley-py", "daedalus-py", "hal-py", "spunkmeyer-py", "kaneda-py"]
 plugin_ripley = "python"
 perfiles = ["estudiante", "python-estudiante", "analisis", "docente"]
-estado = "activo"
+# Privado hasta publicación pública en Fase 3
+estado = "sin-publicar"
 
 [[repo]]
 nombre = "ripley-java"
@@ -866,7 +867,8 @@ paquete = "ripley-java"
 ejecutables = ["ripley-java", "daedalus-java", "hal-java", "spunkmeyer-java", "motoko-java", "bishop-java"]
 plugin_ripley = "java"
 perfiles = ["estudiante", "java-estudiante", "analisis", "docente"]
-estado = "activo"
+# Privado hasta publicación pública en Fase 3
+estado = "sin-publicar"
 
 
 # ─────────────────────────── Contenidos adicionales y herramientas auxiliares ───────────────────────────
