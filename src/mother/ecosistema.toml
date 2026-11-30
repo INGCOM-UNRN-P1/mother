@@ -849,7 +849,7 @@ estado = "ajeno"
 [[repo]]
 nombre = "ripley-py"
 carpeta = "python/satelites/ripley-py"
-url = "https://github.com/INGCOM-UNRN-PII/ripley-py"
+url = "https://github.com/INGCOM-UNRN/ripley-py"
 tipo = "cli"
 paquete = "ripley-py"
 ejecutables = ["ripley-py", "daedalus-py", "hal-py", "spunkmeyer-py", "kaneda-py"]
