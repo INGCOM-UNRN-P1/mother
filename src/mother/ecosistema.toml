@@ -528,7 +528,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "apunte"
-carpeta = "c/documentacion/apunte"
+carpeta = "c/contenido/apunte"
 url = "https://github.com/INGCOM-UNRN-P1/INGCOM-UNRN-P1.github.io"
 tipo = "contenido"
 perfiles = ["contenido"]
@@ -650,8 +650,9 @@ perfiles = ["aula"]
 estado = "retirado"
 
 [[repo]]
-nombre = "cyberdeck"
-carpeta = "c/soporte/cyberdeck"
+nombre = "hardline"
+carpeta = "c/soporte/hardline"
+url = "https://github.com/INGCOM-UNRN-P1/hardline"
 tipo = "especificacion"
 perfiles = ["aula"]
 estado = "especificacion"
@@ -745,7 +746,7 @@ perfiles = []
 estado = "ajeno"
 [[repo]]
 nombre = "enunciados"
-carpeta = "docente/contenidos/enunciados"
+carpeta = "c/contenido/enunciados"
 url = "https://github.com/INGCOM-UNRN-P1/enunciados"
 tipo = "contenido"
 perfiles = ["contenido", "docente"]
@@ -753,7 +754,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "manual-herramientas"
-carpeta = "c/documentacion/manual-herramientas"
+carpeta = "c/contenido/manual-herramientas"
 url = "https://github.com/INGCOM-UNRN/manual-herramientas"
 tipo = "documentacion"
 perfiles = ["estudiante", "docente"]
@@ -789,7 +790,7 @@ estado = "sin-publicar"
 
 [[repo]]
 nombre = "apunte-java"
-carpeta = "java/documentacion/apunte"
+carpeta = "java/contenido/apunte"
 url = "https://github.com/INGCOM-UNRN-PII/INGCOM-UNRN-PII.github.io"
 tipo = "documentacion"
 perfiles = ["contenido"]
@@ -846,7 +847,7 @@ estado = "ajeno"
 [[repo]]
 nombre = "ripley-py"
 carpeta = "python/satelites/ripley-py"
-url = "https://github.com/INGCOM-UNRN/ripley-py"
+url = "https://github.com/INGCOM-UNRN-PII/ripley-py"
 tipo = "cli"
 paquete = "ripley-py"
 ejecutables = ["ripley-py", "daedalus-py", "hal-py", "spunkmeyer-py", "kaneda-py"]
@@ -857,10 +858,147 @@ estado = "sin-publicar"
 [[repo]]
 nombre = "ripley-java"
 carpeta = "java/satelites/ripley-java"
-url = "https://github.com/INGCOM-UNRN/ripley-java"
+url = "https://github.com/INGCOM-UNRN-PII/ripley-java"
 tipo = "cli"
 paquete = "ripley-java"
 ejecutables = ["ripley-java", "daedalus-java", "hal-java", "spunkmeyer-java", "motoko-java", "bishop-java"]
 plugin_ripley = "java"
 perfiles = ["estudiante", "analisis", "docente"]
 estado = "sin-publicar"
+
+
+# ─────────────────────────── Contenidos adicionales y herramientas auxiliares ───────────────────────────
+
+[[repo]]
+nombre = "examenes"
+carpeta = "c/contenido/examenes"
+url = "https://github.com/INGCOM-UNRN-P1/examenes"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "idkfa-parcial_1"
+carpeta = "c/contenido/idkfa-parcial_1"
+url = "https://github.com/INGCOM-UNRN-P1/idkfa-parcial_1"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "preguntas_p1"
+carpeta = "c/contenido/preguntas_p1"
+url = "https://github.com/INGCOM-UNRN-P1/preguntas"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "presentaciones"
+carpeta = "c/contenido/presentaciones"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "dibu"
+carpeta = "docente/contenidos/dibu"
+url = "https://github.com/INGCOM-UNRN/dibu"
+tipo = "binario"
+perfiles = ["contenido"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "dibu-myst"
+carpeta = "docente/contenidos/dibu-myst"
+url = "https://github.com/INGCOM-UNRN/dibu-myst"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "dibu-typst"
+carpeta = "docente/contenidos/dibu-typst"
+url = "https://github.com/INGCOM-UNRN/dibu-typst"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "dibu-web"
+carpeta = "docente/contenidos/dibu-web"
+url = "https://github.com/INGCOM-UNRN/dibu-web"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "plantuml-myst"
+carpeta = "docente/contenidos/plantuml-myst"
+url = "https://github.com/INGCOM-UNRN/plantuml-myst"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "examenes-java"
+carpeta = "java/contenido/examenes"
+url = "https://github.com/INGCOM-UNRN-PII/examenes"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "preguntas_p2"
+carpeta = "java/contenido/preguntas_p2"
+url = "https://github.com/INGCOM-UNRN-PII/preguntas"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "examenes-python"
+carpeta = "python/contenido/examenes"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "preguntas_ingreso"
+carpeta = "python/contenido/preguntas_ingreso"
+url = "https://github.com/INGCOM-UNRN/preguntas-ingreso"
+tipo = "contenido"
+perfiles = ["contenido", "docente"]
+estado = "ajeno"
+
+[[repo]]
+nombre = "py-diagramas"
+carpeta = "python/librerias/py-diagramas"
+tipo = "contenido"
+perfiles = []
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "ganimedes"
+carpeta = "python/satelites/ganimedes"
+url = "https://github.com/martinvilu/ganimedes"
+tipo = "cli"
+paquete = "ganimedes"
+ejecutables = ["ganimedes"]
+perfiles = []
+estado = "ajeno"
+
+[[repo]]
+nombre = "hijitus"
+carpeta = "python/soporte/hijitus"
+tipo = "ejemplo"
+perfiles = []
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "apunte-ingreso"
+carpeta = "python/contenido/apunte-ingreso"
+url = "https://github.com/INGCOM-UNRN/apunte-ingreso"
+tipo = "documentacion"
+perfiles = []
+estado = "ajeno"
