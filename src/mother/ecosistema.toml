@@ -735,7 +735,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "smoke_scorm"
-carpeta = "c/datos/corpus/smoke_scorm"
+carpeta = "c/datos/smoke_scorm"
 tipo = "ejemplo"
 perfiles = ["contenido"]
 estado = "activo"
@@ -765,13 +765,15 @@ estado = "activo"
 [[repo]]
 nombre = "mini_valgrind"
 carpeta = "c/librerias/mini_valgrind"
+url = "https://github.com/INGCOM-UNRN-P1/mini_valgrind"
 tipo = "libreria-c"
 perfiles = ["estudiante"]
-estado = "sin-publicar"
+estado = "activo"
 
 [[repo]]
 nombre = "actividad-estudiante-ejemplo"
-carpeta = "c/datos/corpus/actividad-estudiante-ejemplo"
+carpeta = "c/datos/actividad-estudiante-ejemplo"
+url = "https://github.com/INGCOM-UNRN-P1/actividad-estudiante-ejemplo"
 tipo = "ejemplo"
 perfiles = ["docente"]
 estado = "activo"
@@ -808,7 +810,7 @@ estado = "activo"
 
 [[repo]]
 nombre = "proyecto-gradle"
-carpeta = "java/satelites/proyecto-gradle"
+carpeta = "java/plantillas/proyecto-gradle"
 url = "https://github.com/INGCOM-UNRN-PII/proyecto-gradle"
 tipo = "plantilla"
 perfiles = ["estudiante"]
