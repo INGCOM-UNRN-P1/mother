@@ -48,7 +48,9 @@ class Repo:
 
     @property
     def instalable(self) -> bool:
-        return self.tipo == "cli" and self.estado == "activo"
+        return self.estado == "activo" and (
+            self.tipo == "cli" or (self.tipo == "binario" and bool(self.paquete))
+        )
 
     def requisito_git(self) -> str:
         """Lo que recibe `uv tool install`: siempre desde git, nunca por nombre en PyPI."""
@@ -126,6 +128,8 @@ def interpretar(texto: str, origen: str) -> Manifiesto:
         errores += [f"{repo.nombre}: perfil desconocido «{p}»" for p in repo.perfiles if p not in perfiles]
         if repo.tipo == "cli" and not (repo.paquete and repo.ejecutables):
             errores.append(f"{repo.nombre}: una herramienta necesita `paquete` y `ejecutables`")
+        if repo.tipo == "binario" and repo.paquete and not repo.ejecutables:
+            errores.append(f"{repo.nombre}: un binario con `paquete` necesita `ejecutables`")
         if repo.instalable and not repo.url:
             errores.append(f"{repo.nombre}: una herramienta instalable necesita `url`")
         repos.append(repo)

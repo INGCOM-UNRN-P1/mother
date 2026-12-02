@@ -122,6 +122,20 @@ def test_sin_publicar_no_es_instalable(ruta_manifiesto):
     assert "nueva" not in nombres and "falsa" in nombres
 
 
+def test_binario_con_paquete_es_instalable():
+    m = interpretar(
+        '[perfiles]\ncontenido = "c"\n\n'
+        '[[repo]]\nnombre = "dibu"\ntipo = "binario"\npaquete = "dibu"\n'
+        'ejecutables = ["dibu"]\nurl = "https://github.com/INGCOM-UNRN/dibu"\n'
+        'perfiles = ["contenido"]\nestado = "activo"\n\n'
+        '[[repo]]\nnombre = "jonesy"\ntipo = "binario"\n'
+        'ejecutables = ["jonesy"]\nurl = "https://github.com/INGCOM-UNRN-P1/jonesy"\n'
+        'perfiles = ["contenido"]\nestado = "activo"\n',
+        "prueba",
+    )
+    assert [r.nombre for r in m.seleccionar(["contenido"])] == ["dibu"]
+
+
 @pytest.mark.parametrize("texto, mensaje", [
     ('[perfiles]\n[[repo]]\nnombre = "x"\ntipo = "cli"\nestado = "activo"\nurl = "u"', "necesita `paquete`"),
     ('[perfiles]\n[[repo]]\nnombre = "x"\ntipo = "contenido"\nestado = "activo"\nperfiles = ["p"]', "perfil desconocido"),

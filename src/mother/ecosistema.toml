@@ -909,8 +909,11 @@ nombre = "dibu"
 carpeta = "docente/contenidos/dibu"
 url = "https://github.com/INGCOM-UNRN/dibu"
 tipo = "binario"
+paquete = "dibu"
+ejecutables = ["dibu"]
 perfiles = ["contenido"]
-estado = "ajeno"
+sistema = ["cargo"]
+estado = "activo"
 
 [[repo]]
 nombre = "dibu-myst"
@@ -1006,3 +1009,74 @@ url = "https://github.com/INGCOM-UNRN/apunte-ingreso"
 tipo = "documentacion"
 perfiles = []
 estado = "ajeno"
+
+[[repo]]
+nombre = "manual-herramientas-py"
+carpeta = "python/documentacion/manual-herramientas-py"
+url = "https://github.com/INGCOM-UNRN/manual-herramientas-py"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "manual-herramientas-java"
+carpeta = "java/documentacion/manual-herramientas-java"
+url = "https://github.com/INGCOM-UNRN-PII/manual-herramientas-java"
+tipo = "documentacion"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "deckard-java"
+carpeta = "docente/contenidos/deckard-java"
+url = "https://github.com/INGCOM-UNRN-PII/deckard-java"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "enunciados-java"
+carpeta = "java/contenido/enunciados"
+url = "https://github.com/INGCOM-UNRN-PII/enunciados"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "preguntas-java"
+carpeta = "java/contenido/preguntas"
+url = "https://github.com/INGCOM-UNRN-PII/preguntas"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "contract-docs"
+carpeta = "java/librerias/contract-docs"
+url = "https://github.com/INGCOM-UNRN-PII/contracts-doclet"
+tipo = "especificacion"
+perfiles = []
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "contract-docs-test"
+carpeta = "java/librerias/contract-docs-test"
+url = "https://github.com/INGCOM-UNRN-PII/contracts-doclet-test"
+tipo = "ejemplo"
+perfiles = []
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "maven-proxy-cache"
+carpeta = "java/librerias/maven-proxy-cache"
+url = "https://github.com/INGCOM-UNRN-PII/maven-proxy-cache"
+tipo = "datos"
+perfiles = []
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "proctor-exam-java"
+carpeta = "java/librerias/proctor-exam"
+tipo = "especificacion"
+perfiles = []
+estado = "sin-publicar"
