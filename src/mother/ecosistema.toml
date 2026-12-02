@@ -1096,3 +1096,19 @@ url = "https://github.com/INGCOM-UNRN-PII/toolbox"
 tipo = "contenido"
 perfiles = ["docente"]
 estado = "activo"
+
+[[repo]]
+nombre = "apunte-ejemplos"
+carpeta = "c/contenido/apunte-ejemplos"
+url = "https://github.com/INGCOM-UNRN-P1/apunte-ejemplos"
+tipo = "contenido"
+perfiles = ["contenido"]
+estado = "sin-publicar"
+
+[[repo]]
+nombre = "ingcom-unrn-portal"
+carpeta = "comun/contenido/INGCOM-UNRN.github.io"
+url = "https://github.com/INGCOM-UNRN/INGCOM-UNRN.github.io"
+tipo = "documentacion"
+perfiles = []
+estado = "ajeno"
