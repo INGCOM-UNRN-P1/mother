@@ -562,8 +562,8 @@ estado = "activo"
 
 [[repo]]
 nombre = "mother"
-carpeta = "c/gestion/mother"
-url = "https://github.com/INGCOM-UNRN-P1/mother"
+carpeta = "comun/gestion/mother"
+url = "https://github.com/INGCOM-UNRN/mother"
 tipo = "cli"
 paquete = "mother"
 ejecutables = ["mother"]
@@ -1080,3 +1080,19 @@ carpeta = "java/librerias/proctor-exam"
 tipo = "especificacion"
 perfiles = []
 estado = "sin-publicar"
+
+[[repo]]
+nombre = "toolbox-py"
+carpeta = "python/gestion/toolbox"
+url = "https://github.com/INGCOM-UNRN/toolbox"
+tipo = "contenido"
+perfiles = ["docente"]
+estado = "activo"
+
+[[repo]]
+nombre = "toolbox-java"
+carpeta = "java/gestion/toolbox"
+url = "https://github.com/INGCOM-UNRN-PII/toolbox"
+tipo = "contenido"
+perfiles = ["docente"]
+estado = "activo"

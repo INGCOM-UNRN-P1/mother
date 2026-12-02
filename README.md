@@ -15,7 +15,7 @@ también como un único archivo, `mother.pyz`.
 ## Instalación
 
 ```bash
-uv tool install git+https://github.com/INGCOM-UNRN-P1/mother
+uv tool install git+https://github.com/INGCOM-UNRN/mother
 ```
 
 o, sin instalar nada, con el zipapp del último release:

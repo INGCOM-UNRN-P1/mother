@@ -18,9 +18,31 @@ from dataclasses import dataclass, field
 from importlib import resources
 from pathlib import Path
 
-# p1-tools se publica en GitHub como INGCOM-UNRN-P1/toolbox (el `url` de su entrada en el manifiesto).
+# Manifiesto por defecto (C / P1) y alias por organización/lenguaje.
 URL_MANIFIESTO = "https://raw.githubusercontent.com/INGCOM-UNRN-P1/toolbox/main/ecosistema.toml"
+MANIFIESTOS_POR_ORG = {
+    "c": "https://raw.githubusercontent.com/INGCOM-UNRN-P1/toolbox/main/ecosistema.toml",
+    "p1": "https://raw.githubusercontent.com/INGCOM-UNRN-P1/toolbox/main/ecosistema.toml",
+    "python": "https://raw.githubusercontent.com/INGCOM-UNRN/toolbox/main/ecosistema.toml",
+    "py": "https://raw.githubusercontent.com/INGCOM-UNRN/toolbox/main/ecosistema.toml",
+    "comun": "https://raw.githubusercontent.com/INGCOM-UNRN/toolbox/main/ecosistema.toml",
+    "java": "https://raw.githubusercontent.com/INGCOM-UNRN-PII/toolbox/main/ecosistema.toml",
+    "p2": "https://raw.githubusercontent.com/INGCOM-UNRN-PII/toolbox/main/ecosistema.toml",
+}
 VARIABLE_MANIFIESTO = "MOTHER_MANIFIESTO"
+
+
+def resolver_manifiesto(fuente: str | None = None, *, org: str | None = None) -> str | None:
+    """Devuelve la ruta/URL explícita o resuelve el toolbox de una organización (c, python, java)."""
+    if fuente:
+        return fuente
+    if not org:
+        return None
+    clave = org.strip().lower()
+    if clave not in MANIFIESTOS_POR_ORG:
+        validas = ", ".join(sorted(MANIFIESTOS_POR_ORG))
+        raise ManifiestoInvalido(f"organización desconocida «{org}» (disponibles: {validas})")
+    return MANIFIESTOS_POR_ORG[clave]
 
 
 class ManifiestoInvalido(Exception):

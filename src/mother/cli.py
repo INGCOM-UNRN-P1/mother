@@ -22,7 +22,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from mother import __version__
-from mother.manifiesto import Manifiesto, ManifiestoInvalido, Repo, cargar
+from mother.manifiesto import Manifiesto, ManifiestoInvalido, Repo, cargar, resolver_manifiesto
 
 SCHEMA_VERSION = "1.0.0"
 URL_UV = "https://docs.astral.sh/uv/getting-started/installation/"
@@ -620,7 +620,9 @@ def construir_parser() -> argparse.ArgumentParser:
                     "(siempre desde git, nunca por nombre en PyPI).",
     )
     parser.add_argument("-v", "--version", action="version", version=f"mother {__version__}")
-    parser.add_argument("--manifiesto", help="ruta o URL de ecosistema.toml (por defecto, el publicado en p1-tools)")
+    parser.add_argument("--manifiesto", help="ruta o URL de ecosistema.toml (por defecto, el publicado en toolbox)")
+    parser.add_argument("--org", metavar="ORG",
+                        help="seleccionar el toolbox de una organización: c/p1, python/py/comun o java/p2")
     parser.add_argument("--sin-red", action="store_true", help="no descargar el manifiesto: usar la caché o la copia incluida")
     parser.add_argument("--cuatrimestre", metavar="C",
                         help="usar las versiones fijadas para este cuatrimestre (por defecto, el vigente del manifiesto)")
@@ -716,7 +718,7 @@ def main(argv: list[str] | None = None) -> int:
         parser.print_help()
         return 0
     try:
-        manifiesto = cargar(args.manifiesto, usar_red=not args.sin_red)
+        manifiesto = cargar(resolver_manifiesto(args.manifiesto, org=args.org), usar_red=not args.sin_red)
         if args.comando not in ("fijar", "auditar"):
             manifiesto.aplicar_cuatrimestre(args.cuatrimestre)
         return COMANDOS[args.comando](args, manifiesto)

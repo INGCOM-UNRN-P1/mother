@@ -136,6 +136,17 @@ def test_binario_con_paquete_es_instalable():
     assert [r.nombre for r in m.seleccionar(["contenido"])] == ["dibu"]
 
 
+def test_resolver_manifiesto_por_org():
+    from mother.manifiesto import resolver_manifiesto
+
+    assert "INGCOM-UNRN/toolbox" in (resolver_manifiesto(org="python") or "")
+    assert "INGCOM-UNRN-PII/toolbox" in (resolver_manifiesto(org="java") or "")
+    assert "INGCOM-UNRN-P1/toolbox" in (resolver_manifiesto(org="c") or "")
+    assert resolver_manifiesto("/tmp/m.toml", org="java") == "/tmp/m.toml"
+    with pytest.raises(ManifiestoInvalido, match="organización desconocida"):
+        resolver_manifiesto(org="rust")
+
+
 @pytest.mark.parametrize("texto, mensaje", [
     ('[perfiles]\n[[repo]]\nnombre = "x"\ntipo = "cli"\nestado = "activo"\nurl = "u"', "necesita `paquete`"),
     ('[perfiles]\n[[repo]]\nnombre = "x"\ntipo = "contenido"\nestado = "activo"\nperfiles = ["p"]', "perfil desconocido"),
