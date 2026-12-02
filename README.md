@@ -101,7 +101,8 @@ python3 scripts/construir_zipapp.py --manifiesto ../p1-tools/ecosistema.toml   #
 
 | Opción | Descripción |
 |:--|:--|
-| `--manifiesto` | ruta o URL de ecosistema.toml (por defecto, el publicado en p1-tools) |
+| `--manifiesto` | ruta o URL de ecosistema.toml (por defecto, el publicado en toolbox) |
+| `--org` | seleccionar el toolbox de una organización: c/p1, python/py/comun o java/p2 |
 | `--sin-red` | no descargar el manifiesto: usar la caché o la copia incluida |
 | `--cuatrimestre` | usar las versiones fijadas para este cuatrimestre (por defecto, el vigente del manifiesto) |
 
