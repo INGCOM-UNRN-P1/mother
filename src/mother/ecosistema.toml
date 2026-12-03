@@ -792,7 +792,7 @@ carpeta = "docente/contenidos/dibu-myst"
 url = "https://github.com/INGCOM-UNRN/dibu-myst"
 tipo = "documentacion"
 perfiles = ["contenido"]
-estado = "ajeno"
+estado = "activo"
 
 [[repo]]
 nombre = "dibu-typst"
@@ -800,7 +800,7 @@ carpeta = "docente/contenidos/dibu-typst"
 url = "https://github.com/INGCOM-UNRN/dibu-typst"
 tipo = "documentacion"
 perfiles = ["contenido"]
-estado = "ajeno"
+estado = "activo"
 
 [[repo]]
 nombre = "dibu-web"
@@ -808,7 +808,16 @@ carpeta = "docente/contenidos/dibu-web"
 url = "https://github.com/INGCOM-UNRN/dibu-web"
 tipo = "documentacion"
 perfiles = ["contenido"]
-estado = "ajeno"
+estado = "activo"
+
+[[repo]]
+nombre = "dibu-jupyter"
+carpeta = "docente/contenidos/dibu-jupyter"
+url = "https://github.com/INGCOM-UNRN/dibu-jupyter"
+tipo = "biblioteca"
+paquete = "dibu-jupyter"
+perfiles = ["contenido"]
+estado = "activo"
 
 [[repo]]
 nombre = "plantuml-myst"
